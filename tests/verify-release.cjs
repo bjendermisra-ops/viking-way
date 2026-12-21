@@ -10,7 +10,7 @@ const app=JSON.parse(read('appmanifest.json'));
 const portrait=data[11]>data[10];
 assert.equal(app.orientation,portrait?'portrait':'landscape');
 assert.equal(data[12],4,'engine retains original letterbox layout internally');
-assert.equal(manifest.version,2026122101);
+assert.equal(manifest.version,2026122102);
 for(const f of manifest.fileList)assert(fs.statSync(path.join(root,f)).isFile(),f);
 for(const f of ['game.html','hub-player.js','hub-player.css','hub-game.js','appmanifest.json'])assert(manifest.fileList.includes(f));
 for(const f of ['hub-player.js','hub-game.js','sw.js',c3?'scripts/c3runtime.js':'c2runtime.js',...(c3?['scripts/main.js']:[])])execFileSync(process.execPath,['--check',path.join(root,f)]);

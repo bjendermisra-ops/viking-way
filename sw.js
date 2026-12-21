@@ -1,5 +1,5 @@
 'use strict';
-const VERSION=2026122101;
+const VERSION=2026122102;
 const SCOPE=self.registration.scope;
 const PREFIX='gamehub-'+SCOPE+'-v';
 const CACHE=PREFIX+VERSION;
